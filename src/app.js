@@ -8,7 +8,6 @@ app.use(express.json());
 app.use(vehiculosRouter);
 
 // Manejo de errores: JSON malformado es un dato inválido (400); cualquier otra cosa es un error interno (500).
-// eslint-disable-next-line no-unused-vars
 app.use((err, req, res, next) => {
   if (err.type === 'entity.parse.failed') {
     return res.status(400).json({ guardado: false });

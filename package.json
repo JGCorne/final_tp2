@@ -1,7 +1,6 @@
 {
   "name": "sensores-iot",
   "version": "1.0.0",
-  "description": "",
   "main": "src/index.js",
   "scripts": {
     "start": "node src/index.js"
@@ -10,8 +9,6 @@
     "type": "git",
     "url": "git+https://github.com/JGCorne/final_tp2.git"
   },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {

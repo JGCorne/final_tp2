@@ -14,12 +14,8 @@ const crearVehiculosController = ({ registrarReporteVehiculo, listarVehiculos })
     }
   },
 
-  listar(req, res, next) {
-    try {
-      res.status(200).json(listarVehiculos.ejecutar());
-    } catch (err) {
-      next(err);
-    }
+  listar(req, res) {
+    res.status(200).json(listarVehiculos.ejecutar());
   },
 });
 
